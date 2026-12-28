@@ -14,6 +14,9 @@ def check_server_status():
 def deploy_application():
     return "Application deployed successfully!"
 
+def monitor_cpu():
+    return "CPU utilization: 45%"
+
 if __name__ == "__main__":
     print(greet("DevOps Engineer"))
     print("Sum:", add_numbers(10, 20))
