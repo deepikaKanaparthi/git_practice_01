@@ -14,7 +14,6 @@ def check_server_status():
 def deploy_application():
     return "Application deployed successfully!"
 
-
 if __name__ == "__main__":
     print(greet("DevOps Engineer"))
     print("Sum:", add_numbers(10, 20))
